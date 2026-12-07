@@ -70,4 +70,10 @@ plt.plot(
     linestyle="--"
 )
 
+plt.savefig(
+    "results/actual_vs_predicted.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
 plt.show()

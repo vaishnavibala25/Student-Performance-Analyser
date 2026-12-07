@@ -27,6 +27,13 @@ The model is evaluated using:
 - Mean Absolute Error (MAE)
 - R² Score
 
+## Results
+
+The following graph compares actual exam scores
+with the scores predicted by the Linear Regression model.
+
+![Actual vs Predicted Scores](results/actual_vs_predicted.png)
+
 ## How to Run
 
 1. Clone the repository.
